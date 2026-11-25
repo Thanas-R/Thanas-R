@@ -1,11 +1,9 @@
 <table>
 <tr>
 <td width="65%" valign="top">
-<pre>HI I AM
-ㅤ
-▀█▀ █ █ ▄▀█ █▄ █ ▄▀█ █▀
- █  █▀█ █▀█ █ ▀█ █▀█ ▄█
-ㅤ
+
+ <h1>Hello I am Thanas R</h1> 
+<pre>
 ─ ABOUT ME ───────────────────────────────────────────────────────────────
 am curious developer & student who loves building things, solving problems
 and exploring new tech. i do full stack and  ml related work mostly but am 
