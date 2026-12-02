@@ -2,17 +2,17 @@
 <tr>
 <td width="65%" valign="top">
 
- <h1>Hello I am Thanas R</h1> 
+ <h1>Hello, I am Thanas R</h1> 
 <pre>
 ─ ABOUT ME ───────────────────────────────────────────────────────────────
-am curious developer & student who loves building things, solving problems
-and exploring new tech. i do full stack and  ml related work mostly but am 
+i am an curious developer and student who loves building, solving problems
+and exploring new tech. i mainly do ML and full-stack related work, but am 
 always keen to learn something new. i am also into contributing to OSS  ツ
-right now am trying to build some useful projects & trying a research idea
+currently i am trying to build few useful projects & trying research ideas
 ㅤ
 ─ EXPERIENCES ─────────────────────────────────────────────────────────────
-. The Innovation Lab :..........................Member (May 2026 - Present)
-. QSG Technologies Pvt Ltd:...........Summer Intern (June 2026 - July 2026) </pre>
+. PESU Innovation Lab :.........................Member (May 2026 - Present)
+. QSG Technologies :..................Summer Intern (June 2026 - July 2026) </pre>
 
 **Connect with me:**
 <p align="left">
