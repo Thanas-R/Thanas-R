@@ -47,15 +47,15 @@ currently i am trying to build few useful projects & trying research ideas
 >   <tr>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://thanas.dev">
->         <img src="Project-Images/thanas-portfolio.png" alt="My Portfolio Page preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/thanas-portfolio.png" alt="Portfolio preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">My Portfolio Page <a href="https://github.com/Thanas-R/Thanas-Portfolio"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Portfolio <a href="https://github.com/Thanas-R/Thanas-Portfolio"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="50%" align="center" valign="top">
->       <a href="https://github.com/Thanas-R/nautilus">
->         <img src="Project-Images/nautilus.png" alt="Nautilus preview" width="100%" style="border-radius:12px;" />
+>       <a href="https://nautilus.thanas5-rd.workers.dev/">
+>         <img src="Project-Images/nautilus.png" alt="Nautilus preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Nautilus <a href="https://github.com/Thanas-R/nautilus"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Nautilus <a href="https://github.com/Thanas-R/nautilus"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
@@ -65,16 +65,16 @@ currently i am trying to build few useful projects & trying research ideas
 > <table width="100%">
 >   <tr>
 >     <td width="50%" align="center" valign="top">
->       <a href="https://virdis.vercel.app">
->         <img src="Project-Images/virdis.png" alt="Virdis preview" width="100%" style="border-radius:12px;" />
+>       <a href="https://virdis.thanas.dev">
+>         <img src="Project-Images/virdis.png" alt="Virdis preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Virdis <a href="https://github.com/Thanas-R/Virdis"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Virdis <a href="https://github.com/Thanas-R/Virdis"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="50%" align="center" valign="top">
->       <a href="https://thanas-os.vercel.app/">
->         <img src="Project-Images/thanasos.png" alt="ThanasOS preview" width="100%" style="border-radius:12px;" />
+>       <a href="https://thanasos.thanas.dev">
+>         <img src="Project-Images/thanasos.png" alt="ThanasOS preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">ThanasOS <a href="https://github.com/Thanas-R/thanas-OS"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;ThanasOS <a href="https://github.com/Thanas-R/thanas-OS"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
@@ -85,15 +85,15 @@ currently i am trying to build few useful projects & trying research ideas
 >   <tr>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://github.com/dotpmm/GitDrive">
->         <img src="Project-Images/gitdrive.png" alt="GitDrive preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/gitdrive.png" alt="GitDrive preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">GitDrive <a href="https://github.com/dotpmm/GitDrive"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;GitDrive <a href="https://github.com/dotpmm/GitDrive"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="50%" align="center" valign="top">
->       <a href="https://pesu-mc.vercel.app">
->         <img src="Project-Images/pesu-minecraft.png" alt="PESU Minecraft S3 preview" width="100%" style="border-radius:12px;" />
+>       <a href="https://pesumc.top">
+>         <img src="Project-Images/pesu-minecraft.png" alt="PESU Minecraft S3 preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">PESU Minecraft S3 <a href="https://github.com/Thanas-R/PESU-Minecraft-S3"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;PESU Minecraft S3 <a href="https://github.com/Thanas-R/PESU-Minecraft-S3"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
@@ -103,16 +103,16 @@ currently i am trying to build few useful projects & trying research ideas
 > <table width="100%">
 >   <tr>
 >     <td width="50%" align="center" valign="top">
->       <a href="https://huggingface.co/spaces/pesu-dev/askpesu-dev">
->         <img src="Project-Images/askpesu.png" alt="AskPESU preview" width="100%" style="border-radius:12px;" />
+>       <a href="https://huggingface.co/spaces/pesu-dev/askpesu">
+>         <img src="Project-Images/askpesu.png" alt="AskPESU preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">AskPESU <a href="https://github.com/pesu-dev/ask-pesu"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;AskPESU <a href="https://github.com/pesu-dev/ask-pesu"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://odintree.vercel.app/">
->         <img src="Project-Images/project-odintree.png" alt="Odin Tree preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/project-odintree.png" alt="Odin Tree preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Odin Tree <a href="https://github.com/Thanas-R/OdinTree"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Odin Tree <a href="https://github.com/Thanas-R/OdinTree"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
@@ -123,15 +123,15 @@ currently i am trying to build few useful projects & trying research ideas
 >   <tr>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://smart-chef-pesu.vercel.app/">
->         <img src="Project-Images/smart-chef.png" alt="Smart Chef preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/smart-chef.png" alt="Smart Chef preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Smart Chef <a href="https://github.com/Thanas-R/Smart-Chef"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Smart Chef <a href="https://github.com/Thanas-R/Smart-Chef"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://ask-bookie.vercel.app">
->         <img src="Project-Images/askbookie.png" alt="AskBookie preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/askbookie.png" alt="AskBookie preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">AskBookie_ <a href="https://github.com/Thanas-R/AskBookie_Frontend"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;AskBookie_ <a href="https://github.com/Thanas-R/AskBookie_Frontend"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
@@ -142,15 +142,15 @@ currently i am trying to build few useful projects & trying research ideas
 >   <tr>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://github.com/Thanas-R/Adaptive-Load-Balancer">
->         <img src="Project-Images/adaptiveload.png" alt="Adaptive Load Balancer preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/adaptiveload.png" alt="Adaptive Load Balancer preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Adaptive Load Balancer <a href="https://github.com/Thanas-R/Adaptive-Load-Balancer"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Adaptive Load Balancer <a href="https://github.com/Thanas-R/Adaptive-Load-Balancer"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="50%" align="center" valign="top">
 >       <a href="https://github.com/Thanas-R/slate">
->         <img src="Project-Images/slate.png" alt="Slate preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/slate.png" alt="Slate preview" width="85%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Slate <a href="https://github.com/Thanas-R/slate"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Slate <a href="https://github.com/Thanas-R/slate"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
@@ -161,19 +161,21 @@ currently i am trying to build few useful projects & trying research ideas
 >   <tr>
 >     <td width="33%" align="center" valign="top">
 >       <a href="https://contour-flow.vercel.app">
->         <img src="Project-Images/contour-flow-test.png" alt="Contour Flow preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/contour-flow-test.png" alt="Contour Flow preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">Contour Flow <a href="https://github.com/Thanas-R/contour-flow"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Contour Flow <a href="https://github.com/Thanas-R/contour-flow"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="33%" align="center" valign="top">
 >       <a href="https://pesu-forge.vercel.app/">
->         <img src="Project-Images/pesu-forge.png" alt="PESU Forge preview" width="100%" style="border-radius:12px;" />
+>         <img src="Project-Images/pesu-forge.png" alt="PESU Forge preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
->       <h3 align="left" style="margin:0 0 6px 0;">PESU Forge <a href="https://github.com/Thanas-R/PESU-Forge"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;PESU Forge <a href="https://github.com/Thanas-R/PESU-Forge"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >     <td width="33%" align="center" valign="top">
->       <img src="Project-Images/spheal.png" alt="Spheal preview" width="100%" style="border-radius:12px;" />
->       <h3 align="left" style="margin:0 0 6px 0;">Spheal</h3>
+>       <a href="https://spheal-worldwide.vercel.app/">
+>         <img src="Project-Images/spheal.png" alt="Spheal preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
+>       </a>
+>       <h3 align="left" style="margin:0 0 6px 0; line-height:1;">&nbsp;&nbsp;&nbsp;&nbsp;Spheal <a href="https://github.com/Thanas-R/spheal"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></h3>
 >     </td>
 >   </tr>
 > </table>
