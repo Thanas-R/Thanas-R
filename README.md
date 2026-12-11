@@ -2,17 +2,19 @@
 <tr>
 <td width="65%" valign="top">
 
- <h1>Hello, I am Thanas R</h1> 
-<pre>
-─ ABOUT ME ───────────────────────────────────────────────────────────────
-i am an curious developer and student who loves building, solving problems
-and exploring new tech. i mainly do ML and full-stack related work, but am 
-always keen to learn something new. i am also into contributing to OSS ツ
-currently i am trying to build few useful projects & trying research ideas
-ㅤ
-─ EXPERIENCES ─────────────────────────────────────────────────────────────
-. PESU Innovation Lab :.........................Member (May 2026 - Present)
-. QSG Technologies :..................Summer Intern (June 2026 - July 2026) </pre>
+ <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+
+<p align="justify">
+I am a curious developer and student who enjoys building things and solving problems. My interests lie in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, and <strong>Full-Stack development</strong>. I am always keen to learn, build something, and contribute to OSS.
+</p>
+
+<p align="justify">
+While I tend to keep my work professional, I always try to create a positive environment. I strive to be <strong>honest</strong>, <strong>supportive</strong>, and <strong>dependable</strong> — while taking initiative and stepping up to lead whenever needed confidently.
+</p>
+
+<p align="justify">
+<strong>Highlights:</strong> ML &amp; DL · Full-Stack Development · Open Source · Leadership &amp; Collaboration
+</p>
 
 **Connect with me:**
 <p align="left">
@@ -34,9 +36,8 @@ currently i am trying to build few useful projects & trying research ideas
 ## Tech Stack & Languages
 <p align="left"><a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="45"></a><img width="10"><a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" width="45"></a><img width="10"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" width="45"></a><img width="10"><a href="https://www.oracle.com/java/"><img src="https://skillicons.dev/icons?i=java" width="45"></a><img width="10"><a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="45"></a><img width="10"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45"></a><img width="10"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="45"></a><img width="10"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45"></a><img width="10"><a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="45"></a><img width="10"><a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" width="45"></a><img width="10"><a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="45"></a><img width="10"><a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45"></a><img width="10"><a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45"></a><img width="10"><a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" width="45"></a><img width="10"><a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="45"></a><img width="10"><a href="https://angular.dev/"><img src="https://skillicons.dev/icons?i=angular" width="45"></a><img width="10"><a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45"></a><img width="10"><a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="45"></a><img width="10"><a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="45"></a><img width="10"><a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" width="45"></a><img width="10"><a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45"></a><img width="10"><a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="45"></a><img width="10"><a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" width="45"></a><img width="10"><a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" width="45"></a><img width="10"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45"></a><img width="10"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45"></a><img width="10"><a href="https://bitbucket.org/"><img src="https://skillicons.dev/icons?i=bitbucket" width="45"></a><img width="10"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45"></a><img width="10"><a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="45"></a><img width="10"><a href="https://www.jetbrains.com/pycharm/"><img src="https://skillicons.dev/icons?i=pycharm" width="45"></a></p>
 
-## My Work 
 
-> ### Projects >_< 
+> ## Projects >_< 
 > 
 > <details>
 > <summary>&nbsp;Click Here</summary>
