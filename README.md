@@ -5,20 +5,20 @@
  <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p align="justify">
-I am a curious developer and student who enjoys building things and solving problems. My interests lie in `Machine Learning`, `Deep Learning`, and `Full-Stack development`. I am always keen to learn, build something, and contribute to `OSS`.
+I am a curious developer and student who enjoys building things and solving problems. My work primarily involves <code>Machine Learning</code>, <code>Deep Learning</code> & <code>FullStack development</code> I'm always eager to learn something new and contribute to <code>Open Source</code>
 </p>
 
 <p align="justify">
-While I tend to keep my work professional, I always try to create a positive environment. I strive to be `honest`, `supportive`, and `dependable`, while taking initiative and stepping up to lead confidently whenever needed.
+While I approach my work professionally, I believe in fostering a positive environment. I strive to be honest, supportive, and dependable, taking the initiative to lead when needed while consistently contributing, collaborating, and learning alongside the team
 </p>
 
 <p align="justify">
-Away from my laptop, I love exploring and spending time with my pet turtle.
+Away from my laptop, I love exploring, meeting people & playing with my pet turtle
 </p>
 
 **Connect with me:**
 <p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.5"></a><img width="10">
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a><img width="10">
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a><img width="10">
 <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a><img width="10">
 <a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a><img width="10">
