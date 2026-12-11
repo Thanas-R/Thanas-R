@@ -5,15 +5,15 @@
  <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p align="justify">
-I am a curious developer and student who enjoys building things and solving problems. My interests lie in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, and <strong>Full-Stack development</strong>. I am always keen to learn, build something, and contribute to OSS.
+I am a curious developer and student who enjoys building things and solving problems. My interests lie in `Machine Learning`, `Deep Learning`, and `Full-Stack development`. I am always keen to learn, build something, and contribute to `OSS`.
 </p>
 
 <p align="justify">
-While I tend to keep my work professional, I always try to create a positive environment. I strive to be <strong>honest</strong>, <strong>supportive</strong>, and <strong>dependable</strong> — while taking initiative and stepping up to lead whenever needed confidently.
+While I tend to keep my work professional, I always try to create a positive environment. I strive to be `honest`, `supportive`, and `dependable`, while taking initiative and stepping up to lead confidently whenever needed.
 </p>
 
 <p align="justify">
-<strong>Highlights:</strong> ML &amp; DL · Full-Stack Development · Open Source · Leadership &amp; Collaboration
+Away from my laptop, I love exploring and spending time with my pet turtle.
 </p>
 
 **Connect with me:**
