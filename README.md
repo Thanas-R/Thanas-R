@@ -4,17 +4,16 @@
 
  <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
-<p align="justify">
-I am a curious developer and student who enjoys building things and solving problems. My work primarily involves <code>Machine Learning</code>, <code>Deep Learning</code> & <code>FullStack development</code> I'm always eager to learn something new and contribute to <code>Open Source</code>
-</p>
-
-<p align="justify">
-While I approach my work professionally, I believe in fostering a positive environment. I strive to be honest, supportive, and dependable, taking the initiative to lead when needed while consistently contributing, collaborating, and learning alongside the team
-</p>
-
-<p align="justify">
-Away from my laptop, I love exploring, meeting people & playing with my pet turtle
-</p>
+<pre>
+─ ABOUT ME ───────────────────────────────────────────────────────────────
+i am an curious developer and student who loves building, solving problems
+and exploring new tech. i mainly do ML and full-stack related work, but am 
+always keen to learn something new. i am also into contributing to OSS ツ
+currently i am trying to build few useful projects & trying research ideas
+ㅤ
+─ EXPERIENCES ─────────────────────────────────────────────────────────────
+. PESU Innovation Lab :.........................Member (May 2026 - Present)
+. QSG Technologies :..................Summer Intern (June 2026 - July 2026) </pre>
 
 **Connect with me:**
 <p align="left">
