@@ -17,7 +17,7 @@ currently i am trying to build few useful projects & trying research ideas
 
 **Connect with me:**
 <p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a><img width="10">
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.9"></a><img width="10">
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a><img width="10">
 <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a><img width="10">
 <a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a><img width="10">
