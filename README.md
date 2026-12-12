@@ -5,20 +5,20 @@
  <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
-<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> · <code>full-stack deve</code>
+<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> · <code>full-stack dev</code>
 </p>
-
-
-**Connect with me:**
-<p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a><img width="7">
-<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a><img width="7">
-<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a><img width="7">
-<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a><img width="7">
-<a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="30"></a>
-<img src="https://komarev.com/ghpvc/?username=thanas-r&label=Profile%20views&color=555F6F&style=flat" align="right"/></p>
-
-</td>
+<div align="center">
+  <p>
+    <b>Connect with me:</b>
+    <span style="float: right;">
+      <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a>&nbsp;
+      <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
+      <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
+      <a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a>&nbsp;
+      <a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="30"></a>
+    </span>
+  </p>
+</div>
 
 <td width="20%" align="center" valign="top">
 <img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="170" alt="night sky">
