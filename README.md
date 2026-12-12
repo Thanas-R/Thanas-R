@@ -1,183 +1,155 @@
-<table>
+<!-- header -->
+<table width="100%">
 <tr>
-<td width="65%" valign="top">
+<td width="64%" valign="top">
 
- <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+<h1>hey, i'm thanas <img src="Project-Images/bongo.GIF" width="34" alt="bongo cat"></h1>
 
-<pre>
-─ ABOUT ME ───────────────────────────────────────────────────────────────
-i am an curious developer and student who loves building, solving problems
-and exploring new tech. i mainly do ML and full-stack related work, but am 
-always keen to learn something new. i am also into contributing to OSS ツ
-currently i am trying to build few useful projects & trying research ideas
-ㅤ
-─ EXPERIENCES ─────────────────────────────────────────────────────────────
-. PESU Innovation Lab :.........................Member (May 2026 - Present)
-. QSG Technologies :..................Summer Intern (June 2026 - July 2026) </pre>
+<p>
+<code>software developer</code> &nbsp;·&nbsp; <code>ml engineer</code> &nbsp;·&nbsp; <code>full-stack</code> &nbsp;·&nbsp; bengaluru, india
+</p>
 
-**Connect with me:**
-<p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.9"></a><img width="10">
-<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a><img width="10">
-<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a><img width="10">
-<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a><img width="10">
+<p>
+student at <strong>PES University</strong>, intern at <strong>PESU Innovation Lab</strong> &amp;
+<strong>QSG Technologies</strong>. i build ml pipelines, full-stack apps, dev tools and the
+occasional operating system in a browser tab — then open source whatever survives.
+currently going deep into ml engineering, freelancing and oss.
+</p>
+
+<p>
+<em>right now:</em> shipping a few useful tools, reading ml papers instead of sleeping,
+and occasionally losing to hollow knight bosses.
+</p>
+
+<p>
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a>&nbsp;
+<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
+<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
+<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a>&nbsp;
 <a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="30"></a>
-<img src="https://komarev.com/ghpvc/?username=thanas-r&label=Profile%20views&color=555F6F&style=flat" align="right"/></p>
+</p>
 
 </td>
-
-<td width="29.25%" align="center" valign="middle">
-  <img src="https://i.pinimg.com/736x/e6/a6/cc/e6a6ccf08c38edd428e13fe317f978af.jpg" width="100%"/>
+<td width="36%" align="center" valign="top">
+<img src="https://i.pinimg.com/736x/71/70/74/7170748b8b24665945785219d287c6ae.jpg" width="280" alt="vintage halftone clouds">
 </td>
 </tr>
 </table>
 
-## Tech Stack & Languages
-<p align="left"><a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="45"></a><img width="10"><a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" width="45"></a><img width="10"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" width="45"></a><img width="10"><a href="https://www.oracle.com/java/"><img src="https://skillicons.dev/icons?i=java" width="45"></a><img width="10"><a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="45"></a><img width="10"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45"></a><img width="10"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="45"></a><img width="10"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45"></a><img width="10"><a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="45"></a><img width="10"><a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" width="45"></a><img width="10"><a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="45"></a><img width="10"><a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45"></a><img width="10"><a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45"></a><img width="10"><a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" width="45"></a><img width="10"><a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="45"></a><img width="10"><a href="https://angular.dev/"><img src="https://skillicons.dev/icons?i=angular" width="45"></a><img width="10"><a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45"></a><img width="10"><a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="45"></a><img width="10"><a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="45"></a><img width="10"><a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" width="45"></a><img width="10"><a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45"></a><img width="10"><a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="45"></a><img width="10"><a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch" width="45"></a><img width="10"><a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" width="45"></a><img width="10"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45"></a><img width="10"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45"></a><img width="10"><a href="https://bitbucket.org/"><img src="https://skillicons.dev/icons?i=bitbucket" width="45"></a><img width="10"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45"></a><img width="10"><a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="45"></a><img width="10"><a href="https://www.jetbrains.com/pycharm/"><img src="https://skillicons.dev/icons?i=pycharm" width="45"></a></p>
+<!-- mood strip -->
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/59/5e/cd/595ecd1de13e49ee5bf4e18d47d5d57d.jpg" width="280" alt="aquarium"></td>
+<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/81/59/e0/8159e00bf1b72ec93bce8e002d9edc72.jpg" width="280" alt="lofi room"></td>
+<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/12/6e/ec/126eecab9015560d505deadd181ff64e.jpg" width="280" alt="night drive"></td>
+</tr>
+</table>
 
+## `~/about`
 
-> ## Projects >_< 
-> 
-> <details>
-> <summary>&nbsp;Click Here</summary>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="50%" align="center" valign="top">
->       <a href="https://virdis.thanas.dev">
->         <img src="Project-Images/virdis.png" alt="Virdis preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Virdis</strong> <a href="https://github.com/Thanas-R/Virdis"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="50%" align="center" valign="top">
->       <a href="https://nautilus.thanas5-rd.workers.dev/">
->         <img src="Project-Images/nautilus.png" alt="Nautilus preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Nautilus</strong> <a href="https://github.com/Thanas-R/nautilus"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="50%" align="center" valign="top">
->       <a href="https://thanasos.thanas.dev">
->         <img src="Project-Images/thanasos.png" alt="ThanasOS preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>ThanasOS</strong> <a href="https://github.com/Thanas-R/thanas-OS"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="50%" align="center" valign="top">
->       <a href="https://thanas.dev">
->         <img src="Project-Images/thanas-portfolio.png" alt="Portfolio preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Portfolio</strong> <a href="https://github.com/Thanas-R/Thanas-Portfolio"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="50%" align="center" valign="top">
->       <a href="https://github.com/dotpmm/GitDrive">
->         <img src="Project-Images/gitdrive.png" alt="GitDrive preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>GitDrive</strong> <a href="https://github.com/dotpmm/GitDrive"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="50%" align="center" valign="top">
->       <a href="https://pesumc.top">
->         <img src="Project-Images/pesu-minecraft.png" alt="PESU Minecraft S3 preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>PESU Minecraft S3</strong> <a href="https://github.com/Thanas-R/PESU-Minecraft-S3"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="50%" align="center" valign="top">
->       <a href="https://huggingface.co/spaces/pesu-dev/askpesu">
->         <img src="Project-Images/askpesu.png" alt="AskPESU preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>AskPESU</strong> <a href="https://github.com/pesu-dev/ask-pesu"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="50%" align="center" valign="top">
->       <a href="https://odintree.vercel.app/">
->         <img src="Project-Images/project-odintree.png" alt="Odin Tree preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Odin Tree</strong> <a href="https://github.com/Thanas-R/OdinTree"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="50%" align="center" valign="top">
->       <a href="https://smart-chef-pesu.vercel.app/">
->         <img src="Project-Images/smart-chef.png" alt="Smart Chef preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Smart Chef</strong> <a href="https://github.com/Thanas-R/Smart-Chef"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="50%" align="center" valign="top">
->       <a href="https://ask-bookie.vercel.app">
->         <img src="Project-Images/askbookie.png" alt="AskBookie preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>AskBookie_</strong> <a href="https://github.com/Thanas-R/AskBookie_Frontend"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="50%" align="center" valign="top">
->       <a href="https://github.com/Thanas-R/Adaptive-Load-Balancer">
->         <img src="Project-Images/adaptiveload.png" alt="Adaptive Load Balancer preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Adaptive Load Balancer</strong> <a href="https://github.com/Thanas-R/Adaptive-Load-Balancer"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="50%" align="center" valign="top">
->       <a href="https://github.com/Thanas-R/slate">
->         <img src="Project-Images/slate.png" alt="Slate preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Slate</strong> <a href="https://github.com/Thanas-R/slate"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> <br/>
-> 
-> <table width="100%">
->   <tr>
->     <td width="33%" align="center" valign="top">
->       <a href="https://contour-flow.vercel.app">
->         <img src="Project-Images/contour-flow-test.png" alt="Contour Flow preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Contour Flow</strong> <a href="https://github.com/Thanas-R/contour-flow"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="33%" align="center" valign="top">
->       <a href="https://pesu-forge.vercel.app/">
->         <img src="Project-Images/pesu-forge.png" alt="PESU Forge preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>PESU Forge</strong> <a href="https://github.com/Thanas-R/PESU-Forge"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->     <td width="33%" align="center" valign="top">
->       <a href="https://spheal-worldwide.vercel.app/">
->         <img src="Project-Images/spheal.png" alt="Spheal preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
->       </a>
->       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Spheal</strong> <a href="https://github.com/Thanas-R/spheal"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
->     </td>
->   </tr>
-> </table>
-> 
-> </details>
+<table width="100%">
+<tr>
+<td width="68%" valign="top">
+
+- 🎓 &nbsp;studying at **PES University**, bengaluru
+- 🧪 &nbsp;interning @ **PESU Innovation Lab** + **QSG Technologies**
+- 🧠 &nbsp;currently: ml engineering, full-stack, freelancing, open source
+- 🛠️ &nbsp;into: software eng, ai/ml, data, and a little too much ui/ux
+- 🌀 &nbsp;usually one side project past my free time
+
+*the kind of dev who fixes a bug at 2am and calls it self-care.*
+
+</td>
+<td width="32%" align="center" valign="top">
+<img src="https://i.pinimg.com/736x/da/51/30/da5130ebb922c322c3574f94f754ca82.jpg" width="190" alt="now playing">
+</td>
+</tr>
+</table>
+
+## `~/stack`
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,ts,js,html,css,rust,go&perline=10" alt="languages">
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,nodejs,tailwind,postgres,mysql,mongodb,redis&perline=10" alt="web and data">
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,supabase,docker,git,github,bitbucket,vscode,pycharm,matlab&perline=10" alt="tools">
+</p>
+
+## `~/projects`
+
+<details>
+<summary><strong>&gt;_ my projects &nbsp;(click to peek)</strong></summary>
+<br/>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://virdis.thanas.dev"><img src="Project-Images/virdis.png" width="100%" alt="Virdis"></a>
+<p align="left">&nbsp;<strong>Virdis</strong> — ai farm mapping &amp; crop analytics &nbsp;<a href="https://github.com/Thanas-R/Virdis">↗</a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://nautilus.thanas5-rd.workers.dev/"><img src="Project-Images/nautilus.png" width="100%" alt="Nautilus"></a>
+<p align="left">&nbsp;<strong>Nautilus</strong> — ai knowledge tool with mindmaps &nbsp;<a href="https://github.com/Thanas-R/nautilus">↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://thanasos.thanas.dev"><img src="Project-Images/thanasos.png" width="100%" alt="ThanasOS"></a>
+<p align="left">&nbsp;<strong>ThanasOS</strong> — macOS, but in your browser &nbsp;<a href="https://github.com/Thanas-R/thanas-OS">↗</a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://huggingface.co/spaces/pesu-dev/askpesu"><img src="Project-Images/askpesu.png" width="100%" alt="AskPESU"></a>
+<p align="left">&nbsp;<strong>AskPESU</strong> — ai assistant for PES students &nbsp;<a href="https://github.com/pesu-dev/ask-pesu">↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://odintree.vercel.app/"><img src="Project-Images/project-odintree.png" width="100%" alt="Odin Tree"></a>
+<p align="left">&nbsp;<strong>Odin Tree</strong> — flowchart &amp; graphing tool &nbsp;<a href="https://github.com/Thanas-R/OdinTree">↗</a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://spheal-worldwide.vercel.app/"><img src="Project-Images/spheal.png" width="100%" alt="Spheal"></a>
+<p align="left">&nbsp;<strong>Spheal</strong> — ai travel planner &nbsp;<a href="https://github.com/Thanas-R/spheal">↗</a></p>
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://thanas.dev/projects">&rarr; see all 12 projects on thanas.dev</a></p>
+
+</details>
+
+## `~/off-the-clock`
+
+<table width="100%">
+<tr>
+<td width="24%" align="center" valign="top">
+<img src="https://i.pinimg.com/736x/8a/f5/c0/8af5c083bac2c4dbb49a162655f8f439.jpg" width="210" alt="snoopy">
+</td>
+<td width="72%" valign="top">
+
+- 🎧 &nbsp;lofi playlists on loop, vinyl i'll never own
+- 🕹️ &nbsp;replaying **hollow knight** instead of sleeping
+- 🐶 &nbsp;snoopy comic strips as emotional support
+- 🎨 &nbsp;pixel art, jdm cars, and midnight redesigns
+- 💌 &nbsp;my pins live at **[pinterest.com/Thanas007](https://in.pinterest.com/Thanas007/)**
+
+</td>
+</tr>
+</table>
+
+## `~/say-hi`
+
+<p>
+<a href="https://thanas.dev"><img src="https://img.shields.io/badge/Portfolio-1b2a4a?style=flat-square&logoColor=white" alt="Portfolio"></a>
+<a href="https://thanas.medium.com"><img src="https://img.shields.io/badge/Blog-121212?style=flat-square&logo=medium&logoColor=white" alt="Blog"></a>
+<a href="https://in.pinterest.com/Thanas007/"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" alt="Pinterest"></a>
+<a href="https://huggingface.co/Thanas-R"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+<a href="mailto:thanas5.rd@gmail.com"><img src="https://img.shields.io/badge/Email-2b3a55?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<sub>open to collabs, oss, and anything that looks like a bad idea on a tuesday.</sub>
+
+<p align="right"><img src="https://komarev.com/ghpvc/?username=thanas-r&label=visitors&color=555F6F&style=flat" alt="profile views"></p>
