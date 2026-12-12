@@ -2,10 +2,10 @@
 <tr>
 <td width="70%" valign="top">
 
-<h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+<h1>hello, i am thanas r <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <pre>
-i like building stuff, my interests are in machine learning, deep learning and fullstack
+i like building stuff; my interests are in machine learning, deep learning and fullstack
 currently i am building few useful projects, contributing to OSS & trying research ideas</pre>
 
 
