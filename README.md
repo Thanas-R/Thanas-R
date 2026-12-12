@@ -193,24 +193,4 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 > </table>
 > </details>
 
-<br/>
-
-## `~/off-the-clock`
-
-<table width="100%">
-<tr>
-<td width="20%" align="center" valign="top">
-<img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="170" alt="night sky">
-</td>
-<td width="56%" valign="top">
-
-- love playing with my pet **[turtle siri](https://thanas.dev/turtle)** <3
-- enjoy going on long drives to new places
-- exploring random places & trying out new **food**
-- meeting new people & learning more abt 
-- wasting my time watching anime or playing games
-- listening to **[music](https://open.spotify.com/user/1ruu5bmall8721u0hsnedbbxh)** while i travel to college
-
-</td></tr>
-</table>
 
