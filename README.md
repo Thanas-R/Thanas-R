@@ -10,6 +10,7 @@ learning, deep learning, networking and full-stack development; currently i am t
 few useful projects & contribute to open-source projecs; am also working on a research idea</pre>
 
 <p align="left">
+ㅤ
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
 <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
