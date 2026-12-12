@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="70%" valign="top">
+<td width="75%" valign="top">
 
  <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
@@ -9,12 +9,13 @@
 </p>
 
 <pre>
-─ ABOUT ME ───────────────────────────────────────────────────────────────
-i am an curious developer and student who loves building, solving problems
-and exploring new tech. i mainly do ML and full-stack related work, but am 
-always keen to learn something new. i am also into contributing to OSS ツ
+─ ABOUT ME ─────────────────────────────────────────────────────────────────────────
+i like building stuff, solving problems and exploring new tech ; my interests are in
+machine learning, deep learning, networking & fullstack; currently i am building few
+useful projects, trying to contribute to OSS & working on a research idea
 ㅤ
-currently i am trying to build few useful projects & trying research ideas</pre>
+other than tech, i like to go on long drives, exploring new places and trying out new
+food; i also love playing with my pet turtle named siri, who is an red-eared slider</pre>
 <br/>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
@@ -26,7 +27,7 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 
 </td>
 
-<td width="29.25%" align="center" valign="middle">
+<td width="25%" align="center" valign="middle">
   <img src="https://i.pinimg.com/736x/e6/a6/cc/e6a6ccf08c38edd428e13fe317f978af.jpg" width="100%"/>
 </td>
 
