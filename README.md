@@ -1,18 +1,15 @@
 <table>
 <tr>
-<td width="75%" valign="top">
+<td width="80%" valign="top">
 
- <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
-<p>
- i am an <code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code>
-</p>
+<h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+
 <pre>
-─ ABOUT ME ──────────────────────────────────────────────────────────────────────
-i like building stuff, solving problems and exploring new tech ; my interests are
-in machine learning, deep learning, networking & fullstack; currently i am trying
-build few useful projects & contribute to OSS; am also working on a research idea</pre>
+i like building stuff, my interests are in machine learning, deep learning and full-stack
+currently i am building few useful projects, contributing to OSS & trying a research idea
+i spend most of my time solving random problems,exploring new tech and with my pet turtle
+</pre>
 
-<br/>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
@@ -23,7 +20,7 @@ build few useful projects & contribute to OSS; am also working on a research ide
 
 </td>
 
-<td width="25%" align="center" valign="middle">
+<td width="20%" align="center" valign="middle">
   <img src="https://i.pinimg.com/736x/e6/a6/cc/e6a6ccf08c38edd428e13fe317f978af.jpg" width="100%"/>
 </td>
 
