@@ -13,6 +13,7 @@
 i am an curious developer and student who loves building, solving problems
 and exploring new tech. i mainly do ML and full-stack related work, but am 
 always keen to learn something new. i am also into contributing to OSS ツ
+ㅤ
 currently i am trying to build few useful projects & trying research ideas</pre>
 
 **Connect with me:**
@@ -50,7 +51,7 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 ## `~/my-works`
 >
 > <details>
-> <summary>&nbsp;<strong>projects</strong> &nbsp;<strong>[click to peek]</strong></summary>
+> <summary>&nbsp;<strong>Projects</strong> &nbsp;<strong>[click to peek]</strong></summary>
 >
 > <br/>
 >
