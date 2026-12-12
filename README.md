@@ -5,7 +5,7 @@
  <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
-ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code>
+<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> · <code>full-stack developer</code>
 </p>
 
 
@@ -20,9 +20,10 @@
 
 </td>
 
-<td width="29.25%" align="center" valign="middle">
-  <img src="https://i.pinimg.com/736x/e6/a6/cc/e6a6ccf08c38edd428e13fe317f978af.jpg" width="100%"/>
+<td width="20%" align="center" valign="top">
+<img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="170" alt="night sky">
 </td>
+
 </tr>
 </table>
 
