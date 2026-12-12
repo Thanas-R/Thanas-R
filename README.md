@@ -5,7 +5,7 @@
  <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
-<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> · <code>full-stack developer</code>
+<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> · <code>full-stack deve</code>
 </p>
 
 
