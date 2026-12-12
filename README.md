@@ -5,8 +5,10 @@
 <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
-<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> 
+<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code> · <code>full stack dev</code> 
 </p>
+
+**Connect with me:**
 
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a>&nbsp;
@@ -19,7 +21,7 @@
 
 </td>
 
-<td width="30%" align="center" valign="top">
+<td width="20%" align="center" valign="top">
 <img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="240" alt="night sky">
 </td>
 
