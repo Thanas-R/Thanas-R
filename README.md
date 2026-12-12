@@ -5,7 +5,7 @@
 <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <pre>
-i like building stuff, my interests are in machine learning, deep learning and full stack currentlyy</pre>
+i like building stuff, my interests are in machine learning, deep learning and full-stack</pre>
 
 **Connect with me:**
 
