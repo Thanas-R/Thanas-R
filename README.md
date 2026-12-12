@@ -6,9 +6,7 @@
 
 <pre>
 i like building stuff, my interests are in machine learning, deep learning and full-stack
-currently i am building few useful projects, contributing to OSS & trying a research idea
-i spend most of my time solving random problems,exploring new tech and with my pet turtle
-</pre>
+currently i am building few useful projects, contributing to OSS & trying a research idea</pre>
 
 
 <p align="left">
