@@ -15,7 +15,7 @@ and exploring new tech. i mainly do ML and full-stack related work, but am
 always keen to learn something new. i am also into contributing to OSS ツ
 ㅤ
 currently i am trying to build few useful projects & trying research ideas</pre>
-
+<br/>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
