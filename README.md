@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="70%" valign="top">
 
  <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
@@ -17,7 +17,7 @@ always keen to learn something new. i am also into contributing to OSS ツ
 currently i am trying to build few useful projects & trying research ideas</pre>
 
 <p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a>&nbsp;
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
 <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
 <a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a>&nbsp;
