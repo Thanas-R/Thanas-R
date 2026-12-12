@@ -12,7 +12,7 @@
 ─ ABOUT ME ──────────────────────────────────────────────────────────────────────
 i like building stuff, solving problems and exploring new tech ; my interests are
 in machine learning, deep learning, networking & fullstack; currently i am trying
-build few useful projects & contribute to OSS;i am also working on a research idea</pre>
+build few useful projects & contribute to OSS; am also working on a research idea</pre>
 <br/>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
