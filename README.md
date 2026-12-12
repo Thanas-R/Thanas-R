@@ -1,10 +1,11 @@
-<h1>Hello,, I am Thanas <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 <table>
 <tr>
 <td width="65%" valign="top">
 
+ <h1>Hello, I am Thanas <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+
 <p>
-ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
+ㅤ<code>o</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
 </p>
 
 <pre>
@@ -13,11 +14,7 @@ i am an curious developer and student who loves building, solving problems
 and exploring new tech. i mainly do ML and full-stack related work, but am 
 always keen to learn something new. i am also into contributing to OSS ツ
 ㅤ
-currently i am trying to build few useful projects & trying research ideas
-ㅤ
- ─ EXPERIENCES ─────────────────────────────────────────────────────────────
-. PESU Innovation Lab :.........................Member (May 2026 - Present)
-. QSG Technologies :..................Summer Intern (June 2026 - July 2026) </pre>
+currently i am trying to build few useful projects & trying research ideas</pre>
 
 **Connect with me:**
 <p align="left">
