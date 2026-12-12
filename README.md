@@ -2,7 +2,7 @@
 <tr>
 <td width="65%" valign="top">
 
- <h1>Hey, i am thanas r <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+ <h1>hey, i am thanas r <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
 <code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
@@ -33,14 +33,6 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 </tr>
 </table>
 
-<!-- mood strip -->
-<table width="100%">
-<tr>
-<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/59/5e/cd/595ecd1de13e49ee5bf4e18d47d5d57d.jpg" width="280" alt="aquarium"></td>
-<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/c5/8e/13/c58e132d2c6cab5d41adef5447fb1b26.jpg" width="280" alt="street"></td>
-<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/12/6e/ec/126eecab9015560d505deadd181ff64e.jpg" width="280" alt="night drive"></td>
-</tr>
-</table>
 
 ## `~/tech-stack`
 <p>
@@ -192,5 +184,12 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 >   </tr>
 > </table>
 > </details>
-
+<!-- mood strip -->
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/59/5e/cd/595ecd1de13e49ee5bf4e18d47d5d57d.jpg" width="280" alt="aquarium"></td>
+<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/c5/8e/13/c58e132d2c6cab5d41adef5447fb1b26.jpg" width="280" alt="street"></td>
+<td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/12/6e/ec/126eecab9015560d505deadd181ff64e.jpg" width="280" alt="night drive"></td>
+</tr>
+</table>
 
