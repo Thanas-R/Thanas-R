@@ -4,15 +4,14 @@
 
  <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
-<p>
-ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code>
-</p>
-
 <pre>
 ─ ABOUT ME ──────────────────────────────────────────────────────────────────────
 i like building stuff, solving problems and exploring new tech ; my interests are
 in machine learning, deep learning, networking & fullstack; currently i am trying
 build few useful projects & contribute to OSS; am also working on a research idea</pre>
+<p>
+ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code>
+</p>
 <br/>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
