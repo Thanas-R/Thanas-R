@@ -21,7 +21,7 @@
 
 </td>
 
-<td width="20%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
 <img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="240" alt="night sky">
 </td>
 
