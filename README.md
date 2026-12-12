@@ -36,9 +36,10 @@ few useful projects & contribute to open-source projecs; am also working on a re
 
 
 ## `~/my-works`
+> ### Projects
 >
 > <details>
-> <summary>&nbsp;<strong>Projects</strong> &nbsp;<strong>[click to peek]</strong></summary>
+> <summary>&nbsp;<strong>[click to peek]</strong> &nbsp;</summary>
 >
 > <br/>
 >
