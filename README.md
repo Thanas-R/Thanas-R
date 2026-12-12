@@ -7,7 +7,6 @@
 <pre>
 i like building stuff, my interests are in machine learning, deep learning and full-stack</pre>
 
-**Connect with me:**
 
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a>&nbsp;
