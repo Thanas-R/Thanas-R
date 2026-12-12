@@ -5,7 +5,7 @@
  <h1>hey, i am thanas r <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
-<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
+ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
 </p>
 
 <pre>
@@ -184,7 +184,9 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 >   </tr>
 > </table>
 > </details>
-<!-- mood strip -->
+
+<br/>
+
 <table width="100%">
 <tr>
 <td width="33%" align="center" valign="top"><img src="https://i.pinimg.com/736x/59/5e/cd/595ecd1de13e49ee5bf4e18d47d5d57d.jpg" width="280" alt="aquarium"></td>
