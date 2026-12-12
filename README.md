@@ -2,7 +2,7 @@
 <tr>
 <td width="65%" valign="top">
 
- <h1>hey, i am thanas <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+ <h1>Hey, i am thanas r <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
 <code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
