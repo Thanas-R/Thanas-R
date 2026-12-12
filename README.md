@@ -19,7 +19,7 @@ currently i am building few useful projects, contributing to OSS & trying resear
 
 </td>
 
-<td width="25%" align="center" valign="middle">
+<td width="27%" align="center" valign="middle">
   <img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="100%"/>
 </td>
 
