@@ -2,10 +2,10 @@
 <tr>
 <td width="65%" valign="top">
 
- <h1>Hello, I am Thanas <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+ <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <p>
-ㅤ<code>o</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>full-stack developer</code>
+ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code>
 </p>
 
 <pre>
@@ -18,7 +18,7 @@ currently i am trying to build few useful projects & trying research ideas</pre>
 
 **Connect with me:**
 <p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.9"></a><img width="7">
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a><img width="7">
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a><img width="7">
 <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a><img width="7">
 <a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a><img width="7">
