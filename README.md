@@ -1,15 +1,21 @@
 <table>
 <tr>
-<td width="72%" valign="top">
+<td width="70%" valign="top">
 
-<h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+ <h1>Hello, I am Thanas R<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+
+<p>
+ㅤ<code>software developer</code> · <code>ml engineer</code> · <code>freelancer</code> · <code>open source contributor</code>
+</p>
 
 <pre>
-─ ABOUT ME ────────────────────────────────────────────────────────────────────────────────
-i like building stuff, solving problems and exploring new tech; my interests are in machine
-learning, deep learning, networking and full-stack development; currently i am trying build
-few useful projects & contribute to open-source projecs; am also working on a research idea</pre>
-
+─ ABOUT ME ───────────────────────────────────────────────────────────────
+i am an curious developer and student who loves building, solving problems
+and exploring new tech. i mainly do ML and full-stack related work, but am 
+always keen to learn something new. i am also into contributing to OSS ツ
+ㅤ
+currently i am trying to build few useful projects & trying research ideas</pre>
+<br/>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
@@ -20,13 +26,12 @@ few useful projects & contribute to open-source projecs; am also working on a re
 
 </td>
 
-<td width="28%" align="center" valign="middle">
+<td width="29.25%" align="center" valign="middle">
   <img src="https://i.pinimg.com/736x/e6/a6/cc/e6a6ccf08c38edd428e13fe317f978af.jpg" width="100%"/>
 </td>
 
 </tr>
 </table>
-
 
 ## `~/tech-stack`
 <p align="left"><a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="50" alt="c"></a><img width="6"><a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" width="50" alt="cpp"></a><img width="6"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" width="50" alt="python"></a><img width="6"><a href="https://www.oracle.com/java/"><img src="https://skillicons.dev/icons?i=java" width="50" alt="java"></a><img width="6"><a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="50" alt="typescript"></a><img width="6"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="50" alt="javascript"></a><img width="6"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="50" alt="html"></a><img width="6"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="50" alt="css"></a><img width="6"><a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="50" alt="rust"></a><img width="6"><a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" width="50" alt="go"></a><img width="6"><a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="50" alt="react"></a><img width="6"><a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="50" alt="nextjs"></a><img width="6"><a href="https://angular.dev/"><img src="https://skillicons.dev/icons?i=angular" width="50" alt="angular"></a><img width="6"><a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" width="50" alt="redis"></a><img width="6"><a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="50" alt="mongodb"></a>
