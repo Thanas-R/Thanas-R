@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="74%" valign="top">
+<td width="72%" valign="top">
 
 <h1>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
@@ -20,7 +20,7 @@ few useful projects & contribute to open-source projecs; am also working on a re
 
 </td>
 
-<td width="26%" align="center" valign="middle">
+<td width="28%" align="center" valign="middle">
   <img src="https://i.pinimg.com/736x/e6/a6/cc/e6a6ccf08c38edd428e13fe317f978af.jpg" width="100%"/>
 </td>
 
