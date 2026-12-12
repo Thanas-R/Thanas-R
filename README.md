@@ -2,7 +2,7 @@
 <tr>
 <td width="70%" valign="top">
 
-<h1>`hello, i am thanas r`<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+<h1> `~/tech-stack`<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 
 <pre>
 i like building stuff; my interests are in machine learning, networking and fullstack
