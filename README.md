@@ -17,6 +17,7 @@ always keen to learn something new. i am also into contributing to OSS ツ
 currently i am trying to build few useful projects & trying research ideas</pre>
 
 **Connect with me:**
+<p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
 <a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
