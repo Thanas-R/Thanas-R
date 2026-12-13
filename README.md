@@ -52,7 +52,7 @@ currently i am building few fun projects, contributing to OSS & trying research 
 >       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Virdis</strong> <a href="https://github.com/Thanas-R/Virdis"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
 >     </td>
 >     <td width="50%" align="center" valign="top">
->       <a href="https://nautilus.thanas5-rd.workers.dev/">
+>       <a href="https://nautiluss.pages.dev/">
 >         <img src="Project-Images/nautilus.png" alt="Nautilus preview" width="100%" style="border-radius:12px; display:block; margin:0 auto;" />
 >       </a>
 >       <div align="left" style="margin:0; line-height:1; font-size:1.17em;">&nbsp;&nbsp;<strong>Nautilus</strong> <a href="https://github.com/Thanas-R/nautilus"><img src="https://skillicons.dev/icons?i=github" width="22" align="right" alt="github" /></a></div>
