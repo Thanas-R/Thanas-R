@@ -1,7 +1,6 @@
 <table>
 <tr>
 <td width="70%" valign="top">
-
 <h1>hi, i am thanas</h1>
 
 <pre>
