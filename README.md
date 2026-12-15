@@ -1,9 +1,9 @@
 <table>
 <tr>
-<td width="77%" valign="top"><h2>hi, i am thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
+<td width="74%" valign="top"><h2>Hello, I am Thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
 <pre>
 i like building stuff; my interests are in machine learning, networking and fullstack
-currently i am building few fun projects, contributing to OSS & trying research ideas</pre>
+currently i am building few fun projects, contributing to OSS & doingg research paper</pre>
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="25.7"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="25"></a>&nbsp;
@@ -15,7 +15,7 @@ currently i am building few fun projects, contributing to OSS & trying research 
 
 </td>
 
-<td width="23%" align="center" valign="middle">
+<td width="27%" align="center" valign="middle">
   <img src="https://i.pinimg.com/736x/bc/3b/3d/bc3b3db46a16bba3c8eba25938934216.jpg" width="100%"/>
 </td>
 
