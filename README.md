@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td width="70%" valign="top"><h1>hi, i am thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
+<td width="70%" valign="top"><h2>hi, i am thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
 <pre>
 i like building stuff; my interests are in machine learning, networking and fullstack
 currently i am building few fun projects, contributing to OSS & trying research ideas</pre>
