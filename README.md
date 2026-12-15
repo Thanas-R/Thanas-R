@@ -1,15 +1,15 @@
 <table>
 <tr>
-<td width="70%" valign="top"><h2>hi, i am thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
+<td width="70%" valign="top"><h1>hi, i am thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 <pre>
 i like building stuff; my interests are in machine learning, networking and fullstack
 currently i am building few fun projects, contributing to OSS & trying research ideas</pre>
 <p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
-<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
-<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
-<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a>&nbsp;
-<a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="30"></a>
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="25.7"></a>&nbsp;
+<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="25"></a>&nbsp;
+<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="25"></a>&nbsp;
+<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="25"></a>&nbsp;
+<a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="25"></a>
 <img src="https://komarev.com/ghpvc/?username=thanas-r&label=Profile%20views&color=555F6F&style=flat" align="right"/></p>
 
 
