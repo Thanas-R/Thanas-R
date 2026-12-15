@@ -2,13 +2,13 @@
 <tr>
 <td width="80%" valign="top">
 
-<h2>Hello, I am Thanas R <img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
+<h2>hi, i am thanas <img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
 
 <pre>
 ─ ABOUT ME ────────────────────────────────────────────────────────────────────────────────
 i like building stuff, solving problems and exploring new tech; my interests are in machine
 learning, deep learning, networking and full-stack development; currently i am trying build
-few useful projects & contribute to open-source projecs; am also working on a research idea</pre>
+few useful projects & contribute to open-sourc; also i am working on a research paper on os  </pre>
 
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="25.6"></a>&nbsp;
