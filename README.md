@@ -1,13 +1,9 @@
 <table>
 <tr>
-<td width="70%" valign="top">
-<h1>hi, i am thanas</h1>
-
+<td width="70%" valign="top"><h1>hi, i am thanas<img src="Project-Images/bongo.GIF" width="30" align="right"></h1>
 <pre>
 i like building stuff; my interests are in machine learning, networking and fullstack
 currently i am building few fun projects, contributing to OSS & trying research ideas</pre>
-
-
 <p align="left">
 <a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
 <a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
