@@ -2,20 +2,19 @@
 <tr>
 <td width="80%" valign="top">
 
-<h2>hi, i am thanas <img src="Project-Images/bongo.GIF" width="30" align="right"></h2>
+<h1>hi, i am thanas <img src="Project-Images/bongo.GIF" width="34" align="right"></h1>
 
 <pre>
-─ ABOUT ME ────────────────────────────────────────────────────────────────────────────────
 i like building stuff, solving problems and exploring new tech; my interests are in machine
 learning, deep learning, networking and full-stack development; currently i am trying build
-few useful projects & contribute to open-sourc; also i am working on a research paper on os  </pre>
+few useful projects & contribute to open-sourc; also i am working on a research paper on os </pre>
 
 <p align="left">
-<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="25.6"></a>&nbsp;
-<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="25"></a>&nbsp;
-<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="25"></a>&nbsp;
-<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="25"></a>&nbsp;
-<a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="25"></a>
+<a href="https://thanas.dev"><img src="Project-Images/profile.png" width="30.8"></a>&nbsp;
+<a href="https://www.linkedin.com/in/thanasr/"><img src="https://skillicons.dev/icons?i=linkedin" width="30"></a>&nbsp;
+<a href="mailto:thanas5.rd@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30"></a>&nbsp;
+<a href="https://discord.com/users/677174403859087378"><img src="https://skillicons.dev/icons?i=discord" width="30"></a>&nbsp;
+<a href="https://github.com/Thanas-R"><img src="https://skillicons.dev/icons?i=github" width="30"></a>
 <img src="https://komarev.com/ghpvc/?username=thanas-r&label=Profile%20views&color=555F6F&style=flat" align="right"/></p>
 
 </td>
